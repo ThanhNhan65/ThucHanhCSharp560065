@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\CODE\\Lab02\\Lab02\\Lab02.csproj": {}
+    "c:\\CODE\\Lab02\\Lab02\\Lab02.csproj": {}
   },
   "projects": {
-    "C:\\CODE\\Lab02\\Lab02\\Lab02.csproj": {
+    "c:\\CODE\\Lab02\\Lab02\\Lab02.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\CODE\\Lab02\\Lab02\\Lab02.csproj",
+        "projectUniqueName": "c:\\CODE\\Lab02\\Lab02\\Lab02.csproj",
         "projectName": "Lab02",
-        "projectPath": "C:\\CODE\\Lab02\\Lab02\\Lab02.csproj",
+        "projectPath": "c:\\CODE\\Lab02\\Lab02\\Lab02.csproj",
         "packagesPath": "C:\\Users\\NHAN\\.nuget\\packages\\",
-        "outputPath": "C:\\CODE\\Lab02\\Lab02\\obj\\",
+        "outputPath": "c:\\CODE\\Lab02\\Lab02\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\NHAN\\AppData\\Roaming\\NuGet\\NuGet.Config"
